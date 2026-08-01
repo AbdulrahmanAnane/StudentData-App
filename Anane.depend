@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1692224115 source:e:\navigation science and space technology\courses\amit\project c\anane\sdb.c
+	"SDB.h"
+
+1692118858 e:\navigation science and space technology\courses\amit\project c\anane\sdb.h
+	"STD.h"
+
+1692118892 e:\navigation science and space technology\courses\amit\project c\anane\std.h
+
+1692224174 source:e:\navigation science and space technology\courses\amit\project c\anane\sdbapp.c
+	"SDB.h"
+	<stdio.h>
+
+1692224278 source:e:\navigation science and space technology\courses\amit\project c\anane\main.c
+	"SDB.h"
+	<stdio.h>
+
+1692224278 source:e:\navigation science and space technology\courses\amit\project c\abdulrahman anane youssef\main.c
+	"SDB.h"
+	<stdio.h>
+
+1692118858 e:\navigation science and space technology\courses\amit\project c\abdulrahman anane youssef\sdb.h
+	"STD.h"
+
+1692118892 e:\navigation science and space technology\courses\amit\project c\abdulrahman anane youssef\std.h
+
+1692224115 source:e:\navigation science and space technology\courses\amit\project c\abdulrahman anane youssef\sdb.c
+	"SDB.h"
+
+1692224174 source:e:\navigation science and space technology\courses\amit\project c\abdulrahman anane youssef\sdbapp.c
+	"SDB.h"
+	<stdio.h>
+
+1692224278 source:e:\navigation science and space technology\courses\amit\abdulrahman anane youssef\abdulrahman anane youssef\main.c
+	"SDB.h"
+	<stdio.h>
+
+1692118858 e:\navigation science and space technology\courses\amit\abdulrahman anane youssef\abdulrahman anane youssef\sdb.h
+	"STD.h"
+
+1692118892 e:\navigation science and space technology\courses\amit\abdulrahman anane youssef\abdulrahman anane youssef\std.h
+
+1692224115 source:e:\navigation science and space technology\courses\amit\abdulrahman anane youssef\abdulrahman anane youssef\sdb.c
+	"SDB.h"
+
+1692224174 source:e:\navigation science and space technology\courses\amit\abdulrahman anane youssef\abdulrahman anane youssef\sdbapp.c
+	"SDB.h"
+	<stdio.h>
+
